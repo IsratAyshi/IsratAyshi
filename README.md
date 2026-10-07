@@ -11,7 +11,7 @@
 # Hi there, I'm Ayshi 👋
 
 🎓 BSc in Computer Science & Engineering — BRAC University  
-💻 Fuul Stack Developer | Frontend Specialist | Next.js · MERN stack . Tailwind CSS  
+💻 Full Stack Developer | Frontend Specialist | React · Next.js · MERN stack
 🌱 Currently learning full-stack web development  
 🔬 Background in deep learning and satellite image processing 
 
