@@ -11,17 +11,16 @@
 # Hi there, I'm Ayshi 👋
 
 🎓 BSc in Computer Science & Engineering — BRAC University  
-💻 Full Stack Developer | Frontend Specialist | React · Next.js · MERN stack
-🌱 Currently learning full-stack web development  
+💻 Full Stack Developer | Frontend Specialist | React · Typescript · Next.js · MERN stack  
 🔬 Background in deep learning and satellite image processing 
 
 ---
 
 ## 🚀 What I'm Up To
 
-🐾 Currently building and deploying full-stack platforms using Next.js, Express, and MongoDB  
-📖 Exploring **Next.js App Router**, TypeScript, and responsive web design  
-🎨 Diving deeper into UI/UX with theming, motion & animation while learning Figma MCP on the go  
+🐾 Currently building and deploying full-stack platforms using Next.js, Express, TypeScript  
+📖 Exploring PostgreSQL, TypeScript, Node.js and responsive web design  
+🎨 Diving deeper into UI/UX with theming, motion & animation while learning Figma MCP on the go   
 🤖 Interested in exploring **Software Development, LLMs and AI-assisted development** as a future direction 
 
 ---
